@@ -11,6 +11,31 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8D6CB0267D99426D8E96824A /* Orbitron-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = BA86D9F487604713ADE36E75 /* Orbitron-Light.otf */; };
+		CA112D7F635F4FB487140F1A /* ClashGrotesk-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 26A5CEE4E63F4810A7FC6ABD /* ClashGrotesk-Bold.ttf */; };
+		ACFFFA8269D6459C9C00BCF7 /* ClashGrotesk-Extralight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1B8D016CDCD6462DB1893ECB /* ClashGrotesk-Extralight.ttf */; };
+		6836B7A2361E42E18A6C97E4 /* ClashGrotesk-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 31B4835FE9BC4B5CB6326556 /* ClashGrotesk-Light.ttf */; };
+		D29E4316D773437FB77B354D /* ClashGrotesk-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6BF0C404BA2745A0B1CDB13F /* ClashGrotesk-Medium.ttf */; };
+		3D3895FAA7BC42E49042ADDE /* ClashGrotesk-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A90568523A40466293AEE1F0 /* ClashGrotesk-Regular.ttf */; };
+		0E62F06EADE94B1489AC51C3 /* ClashGrotesk-Semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 00B678B9CFEE48A29B39F406 /* ClashGrotesk-Semibold.ttf */; };
+		278551BCBA49492C86AB30A5 /* GeneralSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 151CCD2CF3ED4A44A9C43B6E /* GeneralSans-Bold.ttf */; };
+		32C1F94FBD8144F2BDAD892E /* GeneralSans-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 068C96CFDEDE48BEAD74733D /* GeneralSans-BoldItalic.ttf */; };
+		745B0F09C4F04BC8BA52ED45 /* GeneralSans-Extralight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1F4482C9C39641BABAB44683 /* GeneralSans-Extralight.ttf */; };
+		6ECDD105C41844C3A97CB2B0 /* GeneralSans-ExtralightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 604C9FD5AC724CC9917FD1C7 /* GeneralSans-ExtralightItalic.ttf */; };
+		D395968EF39E4D299A8F1D40 /* GeneralSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 64F2DD96921E471386ED56F3 /* GeneralSans-Italic.ttf */; };
+		D378B1761BB74FA789D74EAB /* GeneralSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 12C94277A5D7449183656F17 /* GeneralSans-Light.ttf */; };
+		7BF22387C63A4DF9A5D1775A /* GeneralSans-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9A732901A2B34AE4BAAF4B2C /* GeneralSans-LightItalic.ttf */; };
+		65B1D36B75FB4EE5993F1EFD /* GeneralSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5423BC4F31D84DF8AB8CA0DD /* GeneralSans-Medium.ttf */; };
+		69644B7FC3DB43AEBD59F9E6 /* GeneralSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3B4968D214AA480282F6DD58 /* GeneralSans-MediumItalic.ttf */; };
+		9953BD8A9C034164B2F9B45D /* GeneralSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8B0DEE7E522F46EB92A81EFB /* GeneralSans-Regular.ttf */; };
+		3F65D52235534414936F7603 /* GeneralSans-Semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5C9DDD28C7034BB9ABCB5A17 /* GeneralSans-Semibold.ttf */; };
+		4DE23E0E08B24FA2946A6B94 /* GeneralSans-SemiboldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 06629078426D480C807D16E5 /* GeneralSans-SemiboldItalic.ttf */; };
+		CE36847D29314BC7B63157F1 /* Orbitron-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A6C9660655494E65A236C964 /* Orbitron-Black.ttf */; };
+		F048476BA0074D258ABB63CF /* Orbitron-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 851747CC5F31453CA699387E /* Orbitron-Bold.ttf */; };
+		1962A9A5BC6C47A8BEE1D352 /* Orbitron-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 344DF237B4624A75868E8594 /* Orbitron-ExtraBold.ttf */; };
+		A5D2D8DC7FEF4E8CA24B7860 /* Orbitron-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9A5BF1A8968C44E89EE163E0 /* Orbitron-Medium.ttf */; };
+		7F1B430FDB0B4C8296B89EC8 /* Orbitron-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A49266654C047068D2FEA37 /* Orbitron-Regular.ttf */; };
+		F9E53E43ECBB492F97E772AF /* Orbitron-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EEF07D1960C6469BB1F1B772 /* Orbitron-SemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +49,31 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = client/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = client/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		BA86D9F487604713ADE36E75 /* Orbitron-Light.otf */ = {isa = PBXFileReference; name = "Orbitron-Light.otf"; path = "../../assets/fonts/Orbitron-Light.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		26A5CEE4E63F4810A7FC6ABD /* ClashGrotesk-Bold.ttf */ = {isa = PBXFileReference; name = "ClashGrotesk-Bold.ttf"; path = "../../assets/fonts/ClashGrotesk-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1B8D016CDCD6462DB1893ECB /* ClashGrotesk-Extralight.ttf */ = {isa = PBXFileReference; name = "ClashGrotesk-Extralight.ttf"; path = "../../assets/fonts/ClashGrotesk-Extralight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		31B4835FE9BC4B5CB6326556 /* ClashGrotesk-Light.ttf */ = {isa = PBXFileReference; name = "ClashGrotesk-Light.ttf"; path = "../../assets/fonts/ClashGrotesk-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6BF0C404BA2745A0B1CDB13F /* ClashGrotesk-Medium.ttf */ = {isa = PBXFileReference; name = "ClashGrotesk-Medium.ttf"; path = "../../assets/fonts/ClashGrotesk-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A90568523A40466293AEE1F0 /* ClashGrotesk-Regular.ttf */ = {isa = PBXFileReference; name = "ClashGrotesk-Regular.ttf"; path = "../../assets/fonts/ClashGrotesk-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		00B678B9CFEE48A29B39F406 /* ClashGrotesk-Semibold.ttf */ = {isa = PBXFileReference; name = "ClashGrotesk-Semibold.ttf"; path = "../../assets/fonts/ClashGrotesk-Semibold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		151CCD2CF3ED4A44A9C43B6E /* GeneralSans-Bold.ttf */ = {isa = PBXFileReference; name = "GeneralSans-Bold.ttf"; path = "../../assets/fonts/GeneralSans-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		068C96CFDEDE48BEAD74733D /* GeneralSans-BoldItalic.ttf */ = {isa = PBXFileReference; name = "GeneralSans-BoldItalic.ttf"; path = "../../assets/fonts/GeneralSans-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1F4482C9C39641BABAB44683 /* GeneralSans-Extralight.ttf */ = {isa = PBXFileReference; name = "GeneralSans-Extralight.ttf"; path = "../../assets/fonts/GeneralSans-Extralight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		604C9FD5AC724CC9917FD1C7 /* GeneralSans-ExtralightItalic.ttf */ = {isa = PBXFileReference; name = "GeneralSans-ExtralightItalic.ttf"; path = "../../assets/fonts/GeneralSans-ExtralightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		64F2DD96921E471386ED56F3 /* GeneralSans-Italic.ttf */ = {isa = PBXFileReference; name = "GeneralSans-Italic.ttf"; path = "../../assets/fonts/GeneralSans-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		12C94277A5D7449183656F17 /* GeneralSans-Light.ttf */ = {isa = PBXFileReference; name = "GeneralSans-Light.ttf"; path = "../../assets/fonts/GeneralSans-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9A732901A2B34AE4BAAF4B2C /* GeneralSans-LightItalic.ttf */ = {isa = PBXFileReference; name = "GeneralSans-LightItalic.ttf"; path = "../../assets/fonts/GeneralSans-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5423BC4F31D84DF8AB8CA0DD /* GeneralSans-Medium.ttf */ = {isa = PBXFileReference; name = "GeneralSans-Medium.ttf"; path = "../../assets/fonts/GeneralSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3B4968D214AA480282F6DD58 /* GeneralSans-MediumItalic.ttf */ = {isa = PBXFileReference; name = "GeneralSans-MediumItalic.ttf"; path = "../../assets/fonts/GeneralSans-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8B0DEE7E522F46EB92A81EFB /* GeneralSans-Regular.ttf */ = {isa = PBXFileReference; name = "GeneralSans-Regular.ttf"; path = "../../assets/fonts/GeneralSans-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5C9DDD28C7034BB9ABCB5A17 /* GeneralSans-Semibold.ttf */ = {isa = PBXFileReference; name = "GeneralSans-Semibold.ttf"; path = "../../assets/fonts/GeneralSans-Semibold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		06629078426D480C807D16E5 /* GeneralSans-SemiboldItalic.ttf */ = {isa = PBXFileReference; name = "GeneralSans-SemiboldItalic.ttf"; path = "../../assets/fonts/GeneralSans-SemiboldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A6C9660655494E65A236C964 /* Orbitron-Black.ttf */ = {isa = PBXFileReference; name = "Orbitron-Black.ttf"; path = "../../assets/fonts/Orbitron-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		851747CC5F31453CA699387E /* Orbitron-Bold.ttf */ = {isa = PBXFileReference; name = "Orbitron-Bold.ttf"; path = "../../assets/fonts/Orbitron-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		344DF237B4624A75868E8594 /* Orbitron-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Orbitron-ExtraBold.ttf"; path = "../../assets/fonts/Orbitron-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9A5BF1A8968C44E89EE163E0 /* Orbitron-Medium.ttf */ = {isa = PBXFileReference; name = "Orbitron-Medium.ttf"; path = "../../assets/fonts/Orbitron-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7A49266654C047068D2FEA37 /* Orbitron-Regular.ttf */ = {isa = PBXFileReference; name = "Orbitron-Regular.ttf"; path = "../../assets/fonts/Orbitron-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		EEF07D1960C6469BB1F1B772 /* Orbitron-SemiBold.ttf */ = {isa = PBXFileReference; name = "Orbitron-SemiBold.ttf"; path = "../../assets/fonts/Orbitron-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +124,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				EC8A284945A2459C8EBD276B /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +147,39 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		EC8A284945A2459C8EBD276B /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				BA86D9F487604713ADE36E75 /* Orbitron-Light.otf */,
+				26A5CEE4E63F4810A7FC6ABD /* ClashGrotesk-Bold.ttf */,
+				1B8D016CDCD6462DB1893ECB /* ClashGrotesk-Extralight.ttf */,
+				31B4835FE9BC4B5CB6326556 /* ClashGrotesk-Light.ttf */,
+				6BF0C404BA2745A0B1CDB13F /* ClashGrotesk-Medium.ttf */,
+				A90568523A40466293AEE1F0 /* ClashGrotesk-Regular.ttf */,
+				00B678B9CFEE48A29B39F406 /* ClashGrotesk-Semibold.ttf */,
+				151CCD2CF3ED4A44A9C43B6E /* GeneralSans-Bold.ttf */,
+				068C96CFDEDE48BEAD74733D /* GeneralSans-BoldItalic.ttf */,
+				1F4482C9C39641BABAB44683 /* GeneralSans-Extralight.ttf */,
+				604C9FD5AC724CC9917FD1C7 /* GeneralSans-ExtralightItalic.ttf */,
+				64F2DD96921E471386ED56F3 /* GeneralSans-Italic.ttf */,
+				12C94277A5D7449183656F17 /* GeneralSans-Light.ttf */,
+				9A732901A2B34AE4BAAF4B2C /* GeneralSans-LightItalic.ttf */,
+				5423BC4F31D84DF8AB8CA0DD /* GeneralSans-Medium.ttf */,
+				3B4968D214AA480282F6DD58 /* GeneralSans-MediumItalic.ttf */,
+				8B0DEE7E522F46EB92A81EFB /* GeneralSans-Regular.ttf */,
+				5C9DDD28C7034BB9ABCB5A17 /* GeneralSans-Semibold.ttf */,
+				06629078426D480C807D16E5 /* GeneralSans-SemiboldItalic.ttf */,
+				A6C9660655494E65A236C964 /* Orbitron-Black.ttf */,
+				851747CC5F31453CA699387E /* Orbitron-Bold.ttf */,
+				344DF237B4624A75868E8594 /* Orbitron-ExtraBold.ttf */,
+				9A5BF1A8968C44E89EE163E0 /* Orbitron-Medium.ttf */,
+				7A49266654C047068D2FEA37 /* Orbitron-Regular.ttf */,
+				EEF07D1960C6469BB1F1B772 /* Orbitron-SemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +243,31 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				8D6CB0267D99426D8E96824A /* Orbitron-Light.otf in Resources */,
+				CA112D7F635F4FB487140F1A /* ClashGrotesk-Bold.ttf in Resources */,
+				ACFFFA8269D6459C9C00BCF7 /* ClashGrotesk-Extralight.ttf in Resources */,
+				6836B7A2361E42E18A6C97E4 /* ClashGrotesk-Light.ttf in Resources */,
+				D29E4316D773437FB77B354D /* ClashGrotesk-Medium.ttf in Resources */,
+				3D3895FAA7BC42E49042ADDE /* ClashGrotesk-Regular.ttf in Resources */,
+				0E62F06EADE94B1489AC51C3 /* ClashGrotesk-Semibold.ttf in Resources */,
+				278551BCBA49492C86AB30A5 /* GeneralSans-Bold.ttf in Resources */,
+				32C1F94FBD8144F2BDAD892E /* GeneralSans-BoldItalic.ttf in Resources */,
+				745B0F09C4F04BC8BA52ED45 /* GeneralSans-Extralight.ttf in Resources */,
+				6ECDD105C41844C3A97CB2B0 /* GeneralSans-ExtralightItalic.ttf in Resources */,
+				D395968EF39E4D299A8F1D40 /* GeneralSans-Italic.ttf in Resources */,
+				D378B1761BB74FA789D74EAB /* GeneralSans-Light.ttf in Resources */,
+				7BF22387C63A4DF9A5D1775A /* GeneralSans-LightItalic.ttf in Resources */,
+				65B1D36B75FB4EE5993F1EFD /* GeneralSans-Medium.ttf in Resources */,
+				69644B7FC3DB43AEBD59F9E6 /* GeneralSans-MediumItalic.ttf in Resources */,
+				9953BD8A9C034164B2F9B45D /* GeneralSans-Regular.ttf in Resources */,
+				3F65D52235534414936F7603 /* GeneralSans-Semibold.ttf in Resources */,
+				4DE23E0E08B24FA2946A6B94 /* GeneralSans-SemiboldItalic.ttf in Resources */,
+				CE36847D29314BC7B63157F1 /* Orbitron-Black.ttf in Resources */,
+				F048476BA0074D258ABB63CF /* Orbitron-Bold.ttf in Resources */,
+				1962A9A5BC6C47A8BEE1D352 /* Orbitron-ExtraBold.ttf in Resources */,
+				A5D2D8DC7FEF4E8CA24B7860 /* Orbitron-Medium.ttf in Resources */,
+				7F1B430FDB0B4C8296B89EC8 /* Orbitron-Regular.ttf in Resources */,
+				F9E53E43ECBB492F97E772AF /* Orbitron-SemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

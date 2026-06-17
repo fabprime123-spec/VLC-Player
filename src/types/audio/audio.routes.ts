@@ -1,0 +1,10 @@
+export type AudioRoute =
+  | "all"
+  | "playlists"
+  | "folders"
+  | "genres"
+  | "artists"
+  | "albums"
+  | "frequent"
+  | "history"
+  | "mv"
