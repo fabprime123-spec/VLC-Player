@@ -6,14 +6,12 @@ import { type BottomTabBarProps } from "@react-navigation/bottom-tabs"
 import { ImageIcon } from "../components/icons/ImageIcon"
 import { BrowseIcon } from "../components/icons/BrowseIcon"
 import { SettingsIcon } from "../components/icons/SettingIcon"
-
-type IconMap = {
-  [key: string]: (props: { size: number, color: string }) => React.ReactNode
-}
+import { IconProps } from "../types/icon.type"
+import { JSX } from "react"
 
 export function TabBar({ state, navigation }: BottomTabBarProps) {
   const { theme, accent } = useTheme()
-  const icons: IconMap = {
+  const icons: Record<string, (props: IconProps) => JSX.Element> = {
     Video: VideoIcon,
     Audio: AudioIcon,
     Image: ImageIcon,
@@ -25,7 +23,7 @@ export function TabBar({ state, navigation }: BottomTabBarProps) {
     style={[
       styles.container,
       {
-        backgroundColor: theme.background,
+        backgroundColor: theme.card,
         borderTopColor: theme.border
       }
     ]}
@@ -43,7 +41,8 @@ export function TabBar({ state, navigation }: BottomTabBarProps) {
             onPress={onPress}
           >
             <Icon
-              size={route.name == "Video" ? 32 : 26}
+              size={40}
+              strokeWidth={1}
               color={isFocused ? accent : theme.muted}
             />
           </TouchableOpacity>
@@ -55,7 +54,9 @@ export function TabBar({ state, navigation }: BottomTabBarProps) {
 
 const styles = StyleSheet.create({
   container: {
+    display: "flex",
     flexDirection: "row",
+    justifyContent: "space-between",
     height: 80,
     borderTopWidth: 1,
     paddingBottom: 12
@@ -63,6 +64,7 @@ const styles = StyleSheet.create({
   tab: {
     flex: 1,
     justifyContent: "center",
-    alignItems: "center"
+    alignItems: "center",
+    paddingHorizontal: 2,
   }
 })

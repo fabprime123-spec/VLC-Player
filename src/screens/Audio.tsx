@@ -1,3 +1,4 @@
+import { JSX } from 'react'
 import { StyleSheet, View } from 'react-native'
 import { Container } from '../components/ui/Container'
 import { Text } from '../components/ui/Text'
@@ -5,7 +6,7 @@ import { useTheme } from '../theme/Theme'
 import { AudioTabBar } from '../components/tabbar/AudioTabBar'
 import { useAudioStore } from '../store/audio.store'
 
-export function Audio() {
+export function Audio(): JSX.Element {
   const { theme } = useTheme()
   const activeTab = useAudioStore(s => s.activeTab)
   const setActiveTab = useAudioStore(s => s.setActiveTab)
@@ -17,7 +18,7 @@ export function Audio() {
         <Text variant="muted">Musics, playlists and recent activity</Text>
       </View>
 
-      <AudioTabBar activeTab={activeTab} onChange={setActiveTab} />
+      <AudioTabBar activeTab={activeTab} setActiveTab={setActiveTab} />
 
       <View style={styles.statsRow}>
         <View style={[styles.card, { backgroundColor: theme.card }]}>

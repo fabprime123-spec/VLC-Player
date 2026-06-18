@@ -17,7 +17,7 @@ const ThemeContext = createContext<ThemeContextType | null>(null)
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [mode, setMode] = useState<ThemeMode>("dark")
-  const [accentMode, setAccentMode] = useState<AccentMode>("teal")
+  const [accentMode, setAccentMode] = useState<AccentMode>("rose")
 
   const toggleTheme = () => setMode(prev => (prev == "dark" ? "light" : "dark"))
   const changeAccent = (accent: AccentMode) => setAccentMode(accent)

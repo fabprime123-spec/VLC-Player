@@ -1,19 +1,45 @@
-import React from "react"
-import Svg, { Path, Circle } from "react-native-svg"
+import React, { JSX } from "react"
+import { StyleSheet, View } from "react-native"
+import Svg, { Path, G } from "react-native-svg"
+import { IconProps } from "../../types/icon.type"
 
-export function SettingsIcon({ size = 24, color = "#fff", strokeWidth = 2 }) {
+export function SettingsIcon({
+  size = 24,
+  color = "#fff",
+  strokeWidth = 1.5,
+  scaleX = 1,
+  scaleY = 1,
+  style,
+}: IconProps): JSX.Element {
+  // Correct strokeWidth to account for scaleX/scaleY (1.0)
+  const correctedStrokeWidth = strokeWidth
+
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
-      <Path
-        d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"
-        stroke={color}
-        strokeWidth={strokeWidth}
-      />
-      <Path
-        d="M19.4 15a1 1 0 0 0 .2 1.1l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1 1 0 0 0-1.1-.2 1 1 0 0 0-.6.9V21a2 2 0 1 1-4 0v-.2a1 1 0 0 0-.6-.9 1 1 0 0 0-1.1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1 1 0 0 0 .2-1.1 1 1 0 0 0-.9-.6H3a2 2 0 1 1 0-4h.2a1 1 0 0 0 .9-.6 1 1 0 0 0-.2-1.1l-.1-.1A2 2 0 1 1 6.6 6.6l.1.1a1 1 0 0 0 1.1.2H8a1 1 0 0 0 .6-.9V3a2 2 0 1 1 4 0v.2a1 1 0 0 0 .6.9 1 1 0 0 0 1.1-.2l.1-.1A2 2 0 1 1 17.4 6.6l-.1.1a1 1 0 0 0-.2 1.1 1 1 0 0 0 .9.6H21a2 2 0 1 1 0 4h-.2a1 1 0 0 0-.9.6z"
-        stroke={color}
-        strokeWidth={strokeWidth}
-      />
-    </Svg>
+    <View style={[styles.container, { width: size, height: size }, style]}>
+      <Svg width="100%" height="100%" viewBox="-2 0 30 30" fill="none" style={styles.svg}>
+        <G transform={`scale(${scaleX * 1.1}, ${scaleY * 1.1})`} origin="12, 12">
+          <Path
+            d="M9.024 2.783A1 1 0 0 1 10 2h4a1 1 0 0 1 .976.783l.44 1.981c.4.19.781.41 1.14.66l1.938-.61a1 1 0 0 1 1.166.454l2 3.464a1 1 0 0 1-.19 1.237l-1.497 1.373a8.1 8.1 0 0 1 0 1.316l1.497 1.373a1 1 0 0 1 .19 1.237l-2 3.464a1 1 0 0 1-1.166.454l-1.937-.61c-.36.25-.741.47-1.14.66l-.44 1.98A1 1 0 0 1 14 22h-4a1 1 0 0 1-.976-.783l-.44-1.981c-.4-.19-.781-.41-1.14-.66l-1.938.61a1 1 0 0 1-1.166-.454l-2-3.464a1 1 0 0 1 .19-1.237l1.497-1.373a8.097 8.097 0 0 1 0-1.316L2.53 9.97a1 1 0 0 1-.19-1.237l2-3.464a1 1 0 0 1 1.166-.454l1.937.61c.36-.25.741-.47 1.14-.66l.44-1.98zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"
+            stroke={color}
+            strokeWidth={correctedStrokeWidth}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            fillRule="evenodd"
+            clipRule="evenodd"
+          />
+        </G>
+      </Svg>
+    </View>
   )
 }
+
+const styles = StyleSheet.create({
+  container: {
+    justifyContent: "center",
+    alignItems: "center",
+    padding: 2, // Padding to prevent clipping of borders
+  },
+  svg: {
+    overflow: "visible",
+  },
+})
