@@ -3,7 +3,7 @@ import { StyleSheet, View } from "react-native"
 import Svg, { Path, G, Circle } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 
-export function VideoIcon({
+export const VideoIcon = React.memo(function VideoIcon({
   size = 24,
   color = "#fff",
   strokeWidth = 1.5,
@@ -67,7 +67,7 @@ export function VideoIcon({
       </Svg>
     </View>
   )
-}
+})
 
 const styles = StyleSheet.create({
   container: {

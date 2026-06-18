@@ -2,7 +2,7 @@ import React, { JSX } from "react"
 import Svg, { Path } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 
-export function MusicIcon({ size = 20, color = "#fff" }: IconProps): JSX.Element {
+export const MusicIcon = React.memo(function MusicIcon({ size = 20, color = "#fff" }: IconProps): JSX.Element {
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
       <Path
@@ -12,4 +12,4 @@ export function MusicIcon({ size = 20, color = "#fff" }: IconProps): JSX.Element
       />
     </Svg>
   )
-}
+})

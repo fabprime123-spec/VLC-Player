@@ -4,7 +4,7 @@ import Svg, { G, Path } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 import { useTheme } from "../../theme/Theme"
 
-export function BrowseIcon({
+export const BrowseIcon = React.memo(function BrowseIcon({
   size = 24,
   color = "#fff",
   strokeWidth = 1.5,
@@ -42,7 +42,7 @@ export function BrowseIcon({
       </Svg>
     </View>
   )
-}
+})
 
 const styles = StyleSheet.create({
   container: {

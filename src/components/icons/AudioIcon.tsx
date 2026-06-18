@@ -3,7 +3,7 @@ import { StyleSheet, View } from "react-native"
 import Svg, { Path, G } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 
-export function AudioIcon({
+export const AudioIcon = React.memo(function AudioIcon({
   size = 24,
   color = "#fff",
   strokeWidth = 1,
@@ -27,7 +27,7 @@ export function AudioIcon({
       </Svg>
     </View>
   )
-}
+})
 
 const styles = StyleSheet.create({
   container: {

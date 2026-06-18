@@ -1,6 +1,6 @@
 import { create } from "zustand"
-import { AudioRoute } from "../types/audio/audio.routes"
-import { Audio } from "../types/audio/audio.type"
+import { AudioRoute } from "../../types/audio/audio.routes"
+import { Audio } from "../../types/audio/audio.type"
 
 interface AudioState {
   activeTab: AudioRoute,

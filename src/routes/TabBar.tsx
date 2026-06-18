@@ -42,7 +42,7 @@ export function TabBar({ state, navigation }: BottomTabBarProps) {
           >
             <Icon
               size={40}
-              strokeWidth={1}
+              strokeWidth={0.95}
               color={isFocused ? accent : theme.muted}
             />
           </TouchableOpacity>
@@ -59,7 +59,7 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     height: 80,
     borderTopWidth: 1,
-    paddingBottom: 12
+    paddingBottom: 15
   },
   tab: {
     flex: 1,

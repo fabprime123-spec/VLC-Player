@@ -27,7 +27,7 @@ export function AudioTabBar({ activeTab, setActiveTab }: AudioTabBarProps): JSX.
   const { theme, accent } = useTheme()
 
   return <View style={[styles.wrapper, { borderBottomColor: theme.border }]}>
-    <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 10 }}>
       {
         tabs.map((tab: AudioRoute) => {
           const isActive: boolean = activeTab === tab
@@ -38,15 +38,15 @@ export function AudioTabBar({ activeTab, setActiveTab }: AudioTabBarProps): JSX.
             onPress={() => setActiveTab(tab)}
             style={[
               styles.tab, {
-                backgroundColor: isActive ? accent : "#00000000",
-                borderColor: theme.border
+                backgroundColor: isActive ? accent : theme.surface,
+                borderColor: theme.border,
+                aspectRatio: !isActive ? 1.1 : undefined
               }
             ]}
           >
             {Icon && (
               <Icon
-                size={16}
-                style={{ borderColor: "#fff", borderWidth: 2, paddingHorizontal: 4 }}
+                size={26}
                 color={isActive ? "#fff" : theme.muted}
               />
             )}
@@ -62,23 +62,23 @@ export function AudioTabBar({ activeTab, setActiveTab }: AudioTabBarProps): JSX.
 
 const styles = StyleSheet.create({
   wrapper: {
-    height: 52,
-    justifyContent: "center",
-    borderBottomWidth: 1
+    height: 45,
+    justifyContent: "center"
   },
   tab: {
     flexDirection: "row",
     alignItems: "center",
-    gap: 6,
-    height: 40,
+    justifyContent: "center",
+    gap: 0,
+    height: 36,
     paddingHorizontal: 10,
-    marginHorizontal: 6,
     borderRadius: 999,
-    borderWidth: 1
+    borderWidth: 0.5
   },
   label: {
     fontSize: 12,
     color: "#fff",
-    fontWeight: "600"
+    fontWeight: "600",
+    paddingRight: 4
   }
 })

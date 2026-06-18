@@ -1,15 +1,51 @@
 import React, { JSX } from "react"
-import Svg, { Path } from "react-native-svg"
+import { StyleSheet, View } from "react-native"
+import Svg, { G, Path, Rect } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 
-export function AllIcon({ size = 20, color = "#fff" }: IconProps): JSX.Element {
+export const AllIcon = React.memo(function AllIcon({
+  size = 24,
+  color = "#fff",
+  strokeWidth = 1.5,
+  scaleX = 1,
+  scaleY = 1,
+  style,
+}: IconProps): JSX.Element {
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
-      <Path
-        d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z"
-        stroke={color}
-        strokeWidth={1.8}
-      />
-    </Svg>
+    <View style={[styles.container, { width: size, height: size }, style]}>
+      <Svg width="100%" height="100%" viewBox="-3 -3 30 30" fill="none" style={styles.svg}>
+        <G transform={`scale(${scaleX * 1.0}, ${scaleY * 1.0})`} origin="12, 12">
+          {/* Outer square box */}
+          <Rect
+            x={3}
+            y={3}
+            width={18}
+            height={18}
+            rx={2.5}
+            stroke={color}
+            strokeWidth={strokeWidth}
+            fill="none"
+          />
+          {/* Horizontal and vertical divider cross lines */}
+          <Path
+            d="M 12 3 V 21 M 3 12 H 21"
+            stroke={color}
+            strokeWidth={strokeWidth}
+            strokeLinecap="round"
+          />
+        </G>
+      </Svg>
+    </View>
   )
-}
+})
+
+const styles = StyleSheet.create({
+  container: {
+    justifyContent: "center",
+    alignItems: "center",
+    padding: 2,
+  },
+  svg: {
+    overflow: "visible",
+  },
+})

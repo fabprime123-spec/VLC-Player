@@ -1,4 +1,4 @@
-const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config');
+const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config')
 
 /**
  * Metro configuration
@@ -6,6 +6,18 @@ const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config');
  *
  * @type {import('@react-native/metro-config').MetroConfig}
  */
-const config = {};
+const path = require("path")
+const defaultConfig = getDefaultConfig(__dirname)
 
-module.exports = mergeConfig(getDefaultConfig(__dirname), config);
+module.exports = mergeConfig(defaultConfig, {
+  watchFolders: [path.resolve(__dirname, "../assets")],
+  resolver: {
+    assetExts: [
+      ...defaultConfig.resolver.assetExts,
+      "jpg", "jpeg", "png", "webp", "svg"
+    ],
+    extraNodeModules: {
+      "@assets": path.resolve(__dirname, "../assets")
+    }
+  }
+})

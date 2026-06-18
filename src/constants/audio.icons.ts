@@ -1,17 +1,27 @@
 import { JSX } from "react"
-import { AllIcon, FolderIcon, MusicIcon } from "./icons"
+import {
+  AllIcon,
+  FolderIcon,
+  PlaylistIcon,
+  GenresIcon,
+  AlbumIcon,
+  ArtistIcon,
+  OftenIcon,
+  HistoryIcon,
+  MvIcon
+} from "./icons"
 import { IconProps } from "../types/icon.type"
 
 export const audioIcons: AudioIcons = {
   all: AllIcon,
-  playlists: MusicIcon,
+  playlists: PlaylistIcon,
   folders: FolderIcon,
-  genres: MusicIcon,
-  albums: MusicIcon,
-  artists: MusicIcon,
-  frequent: MusicIcon,
-  history: MusicIcon,
-  mv: MusicIcon
+  genres: GenresIcon,
+  albums: AlbumIcon,
+  artists: ArtistIcon,
+  frequent: OftenIcon,
+  history: HistoryIcon,
+  mv: MvIcon
 }
 
 export interface AudioIcons {

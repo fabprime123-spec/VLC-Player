@@ -3,7 +3,7 @@ import { StyleSheet, View } from "react-native"
 import Svg, { Path, G } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 
-export function SettingsIcon({
+export const SettingsIcon = React.memo(function SettingsIcon({
   size = 24,
   color = "#fff",
   strokeWidth = 1.5,
@@ -31,7 +31,7 @@ export function SettingsIcon({
       </Svg>
     </View>
   )
-}
+})
 
 const styles = StyleSheet.create({
   container: {

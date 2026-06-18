@@ -1,28 +1,59 @@
 import React, { JSX } from "react"
-import Svg, { G, Path } from "react-native-svg"
+import { StyleSheet, View } from "react-native"
+import Svg, { G, Path, Circle } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 
-export function FolderIcon({ size = 20, color = "#fff", strokeWidth }: IconProps): JSX.Element {
+export const FolderIcon = React.memo(function FolderIcon({
+  size = 24,
+  color = "#fff",
+  strokeWidth = 1.5,
+  scaleX = 1,
+  scaleY = 1,
+  style,
+}: IconProps): JSX.Element {
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
-      <G origin="12, 12">
-        {/* Exact outline mapping out the unique overlapping folder paths */}
-        <Path
-          fill={"none"}
-          d="M2 7a3 3 0 0 1 3-3h5.5c.7 0 1.3.4 1.7.9L15 9h4a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7z"
-          stroke={color}
-          strokeWidth={strokeWidth}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <Path
-          fill={"none"}
-          d="M12.5 4.5l6.5 16.5"
-          stroke={color}
-          strokeWidth={strokeWidth}
-          strokeLinecap="round"
-        />
-      </G>
-    </Svg>
+    <View style={[styles.container, { width: size, height: size }, style]}>
+      <Svg width="100%" height="100%" viewBox="-3 -3 30 30" fill="none" style={styles.svg}>
+        <G transform={`scale(${scaleX * 1.0}, ${scaleY * 1.0})`} origin="12, 12">
+          {/* Folder boundary with opening at bottom-right for the music note */}
+          <Path
+            d="M 20 12 V 8 C 20 6.9, 19.1 6, 18 6 H 12 L 10 4 H 4 C 2.9 4, 2 4.9, 2 6 V 18 C 2 19.1, 2.9 20, 4 20 H 11"
+            stroke={color}
+            strokeWidth={strokeWidth}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            fill="none"
+          />
+          {/* Music note in the bottom right */}
+          <Path
+            d="M 18 18 V 10 H 21"
+            stroke={color}
+            strokeWidth={strokeWidth}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            fill="none"
+          />
+          <Circle
+            cx={16}
+            cy={18}
+            r={2}
+            stroke={color}
+            strokeWidth={strokeWidth}
+            fill="none"
+          />
+        </G>
+      </Svg>
+    </View>
   )
-}
+})
+
+const styles = StyleSheet.create({
+  container: {
+    justifyContent: "center",
+    alignItems: "center",
+    padding: 2,
+  },
+  svg: {
+    overflow: "visible",
+  },
+})

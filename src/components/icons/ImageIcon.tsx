@@ -4,7 +4,7 @@ import Svg, { Path, G, Rect } from "react-native-svg"
 import { IconProps } from "../../types/icon.type"
 import { useTheme } from "../../theme/Theme"
 
-export function ImageIcon({
+export const ImageIcon = React.memo(function ImageIcon({
   size = 24,
   color = "#fff",
   strokeWidth = 1.5,
@@ -13,7 +13,7 @@ export function ImageIcon({
   style,
 }: IconProps): JSX.Element {
   const { theme } = useTheme()
-  
+
   // Outer container is at scale 0.92 (viewBoxScale is 24/32 = 0.75, combined scale is 0.75 * 0.92 = 0.69)
   const containerStrokeWidth = strokeWidth / 0.69
 
@@ -24,7 +24,7 @@ export function ImageIcon({
     <View style={[styles.container, { width: size, height: size }, style]}>
       <Svg width="100%" height="100%" viewBox="-3 -3 38 38" fill="none" style={styles.svg}>
         {/* Outer border container scaled to 0.92 (standard size) */}
-        <G transform={`scale(${scaleX * 0.92}, ${scaleY * 0.92})`} origin="16, 16">
+        <G transform={`scale(${scaleX * 0.95}, ${scaleY * 0.95})`} origin="16, 16">
           <Rect
             x={1.5}
             y={1.5}
@@ -38,7 +38,7 @@ export function ImageIcon({
             strokeLinejoin="round"
           />
         </G>
-        
+
         {/* Mountains and Sun elements scaled to 0.92 (standard size, perfectly centered) */}
         <G transform={`scale(${scaleX * 0.92}, ${scaleY * 0.92})`} origin="16, 16">
           {/* Left mountain peak */}
@@ -70,7 +70,7 @@ export function ImageIcon({
       </Svg>
     </View>
   )
-}
+})
 
 const styles = StyleSheet.create({
   container: {
