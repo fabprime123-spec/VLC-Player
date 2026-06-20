@@ -1,6 +1,7 @@
 import { StyleSheet, TouchableOpacity, View } from "react-native"
 import { Text } from "../ui/Text"
 import { useTheme } from "../../theme/Theme"
+import { ArrowDownUp, Bolt, Search } from "lucide-react-native"
 
 export function AudioHeader() {
   const { theme, accent } = useTheme()
@@ -13,15 +14,15 @@ export function AudioHeader() {
 
     <View style={styles.actions}>
       <TouchableOpacity style={[styles.button, { borderColor: theme.border }]}>
-        <Text>⌕</Text>
+        <Search color={theme.foreground} />
       </TouchableOpacity>
 
       <TouchableOpacity style={[styles.button, { borderColor: theme.border }]}>
-        <Text>⇅</Text>
+        <ArrowDownUp color={theme.foreground} />
       </TouchableOpacity>
 
       <TouchableOpacity style={[styles.button, { backgroundColor: accent }]}>
-        <Text>⚙</Text>
+        <Bolt color={theme.foreground} />
       </TouchableOpacity>
     </View>
   </View>

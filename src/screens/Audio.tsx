@@ -5,6 +5,7 @@ import { AudioTabBar } from '../components/tabbar/AudioTabBar'
 import { useAudioStore } from '../store/audio/audio.store'
 import { AudioHeader } from '../components/audio/AudioHeader'
 import { AudioContentRenderer } from '../components/audio/AudioContentRenderer'
+import { MiniPlayer } from '../player/audio/MiniPlayer'
 
 export function Audio(): JSX.Element {
   const activeTab = useAudioStore(s => s.activeTab)
@@ -20,6 +21,8 @@ export function Audio(): JSX.Element {
       <View style={styles.content}>
         <AudioContentRenderer />
       </View>
+
+      <MiniPlayer />
     </Container>
   )
 }
@@ -36,6 +39,6 @@ const styles = StyleSheet.create({
   },
   header: {
     width: "100%",
-    gap: 15
+    gap: 15,
   }
 })

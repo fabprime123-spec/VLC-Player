@@ -1,13 +1,15 @@
 import { View, StyleSheet, TouchableOpacity, Dimensions, Animated } from "react-native"
-import { Text } from "../../components/ui/Text"
 import { useTheme } from "../../theme/Theme"
 import { useNavigation } from "@react-navigation/native"
-import { useRef } from "react"
+import { useRef, useState } from "react"
 import { PanGestureHandler, State } from "react-native-gesture-handler"
 import { SafeAreaView } from "react-native-safe-area-context"
-import { AudioSlider } from "./AudioSlider"
-import { Artwork } from "./Artwork"
-import { ThreeDotsIcon } from "../../components/icons/ThreeDotsIcon"
+import { Artwork } from "./fullplayer/Artwork"
+import { ThreeDotsIcon } from "./fullplayer/ThreeDotsIcon"
+import { AudioInfo } from "./fullplayer/AudioInfo"
+import { AudioSlider } from "./fullplayer/AudioSlider"
+import { Controls } from "./fullplayer/Controls"
+import { Features } from "./fullplayer/Features"
 
 const HEIGHT = Dimensions.get("window").height
 
@@ -39,15 +41,11 @@ export function FullPlayer() {
   }
 
   return (
-
     <Animated.View
-      style={[
-        styles.container,
-        {
-          backgroundColor: theme.background,
-          transform: [{ translateY }]
-        }
-      ]}
+      style={[styles.container, {
+        backgroundColor: theme.background,
+        transform: [{ translateY }]
+      }]}
     >
       <SafeAreaView
         style={styles.safe}
@@ -66,7 +64,11 @@ export function FullPlayer() {
             <Artwork />
           </View>
         </PanGestureHandler>
+
+        <Features />
+        <AudioInfo title="A Thousand Years" album="Twilight Saga" artist="Christina Perri" />
         <AudioSlider value={0} max={100} />
+        <Controls />
       </SafeAreaView>
     </Animated.View>
   )
@@ -78,32 +80,45 @@ const styles = StyleSheet.create({
     borderTopLeftRadius: 30,
     borderTopRightRadius: 30,
     alignItems: "center",
-    paddingTop: 20,
+  },
+  linearGradient: {
+    position: "absolute",
+    height: "100%",
+    width: "100%",
+    borderRadius: 5
   },
   handle: {
     width: 50,
     height: 5,
     borderRadius: 20,
-    marginBottom: 40,
-  },
-  artwork: {
-    width: 280,
-    height: 280,
-    borderRadius: 25
-  },
-  title: {
-    fontSize: 26,
-    marginTop: 30
   },
   safe: {
     flex: 1,
     width: "100%",
     alignItems: "center",
-    gap: 10
+    justifyContent: "space-evenly",
+    paddingVertical: 20,
+    paddingBottom: 40,
+    gap: 10,
+    paddingHorizontal: 20
   },
   dragArea: {
     width: "100%",
     height: "auto",
+    alignItems: "center",
+    gap: 10
+  },
+  timeline: {
+    width: "100%",
+    height: "auto",
+    display: "flex",
+    flexDirection: "row",
+    justifyContent: "space-between",
     alignItems: "center"
+  },
+  thumb: {
+    height: 5,
+    width: 5,
+    backgroundColor: "#fff"
   }
 })

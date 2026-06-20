@@ -10,13 +10,14 @@ import {
   HistoryIcon,
   MvIcon
 } from "./icons"
+import { ListMusic, Headphones } from "lucide-react-native"
 import { IconProps } from "../types/icon.type"
 
 export const audioIcons: AudioIcons = {
   all: AllIcon,
-  playlists: PlaylistIcon,
+  playlists: ListMusic,
   folders: FolderIcon,
-  genres: GenresIcon,
+  genres: Headphones,
   albums: AlbumIcon,
   artists: ArtistIcon,
   frequent: OftenIcon,
@@ -25,13 +26,13 @@ export const audioIcons: AudioIcons = {
 }
 
 export interface AudioIcons {
-  all: (props: IconProps) => JSX.Element
-  playlists: (props: IconProps) => JSX.Element
-  folders: (props: IconProps) => JSX.Element
-  genres: (props: IconProps) => JSX.Element
-  albums: (props: IconProps) => JSX.Element
-  artists: (props: IconProps) => JSX.Element
-  frequent: (props: IconProps) => JSX.Element
-  history: (props: IconProps) => JSX.Element
-  mv: (props: IconProps) => JSX.Element
+  all: (props: IconProps) => React.ReactNode
+  playlists: (props: IconProps) => React.ReactNode
+  folders: (props: IconProps) => React.ReactNode
+  genres: (props: IconProps) => React.ReactNode
+  albums: (props: IconProps) => React.ReactNode
+  artists: (props: IconProps) => React.ReactNode
+  frequent: (props: IconProps) => React.ReactNode
+  history: (props: IconProps) => React.ReactNode
+  mv: (props: IconProps) => React.ReactNode
 }

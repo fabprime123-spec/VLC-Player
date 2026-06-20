@@ -1,8 +1,9 @@
-import { StyleSheet, TouchableOpacity, View } from "react-native"
+import { Image, StyleSheet, TouchableOpacity, View } from "react-native"
 import { useTheme } from "../../theme/Theme"
 import { Audio } from "../../types/audio/audio.type"
 import { Text } from "../ui/Text"
 import { useNavigation } from "@react-navigation/native"
+import cover from "../../assets/windows-11-abstract-3840x2400-20792.png"
 
 export function AudioCard({ audio }: { audio: Audio }) {
   const { theme, accent } = useTheme()
@@ -12,11 +13,10 @@ export function AudioCard({ audio }: { audio: Audio }) {
     style={[styles.container]}
     onPress={() => navigation.navigate("FullPlayer" as never)}
   >
-    <View
-      style={[
-        styles.cover,
-        { backgroundColor: accent }
-      ]}
+    <Image
+      source={cover}
+      fadeDuration={1000}
+      style={styles.cover}
     />
 
     <View style={styles.textField}>

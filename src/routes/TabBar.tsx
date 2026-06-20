@@ -7,11 +7,11 @@ import { ImageIcon } from "../components/icons/ImageIcon"
 import { BrowseIcon } from "../components/icons/BrowseIcon"
 import { SettingsIcon } from "../components/icons/SettingIcon"
 import { IconProps } from "../types/icon.type"
-import { JSX } from "react"
+import React, { JSX } from "react"
 
 export function TabBar({ state, navigation }: BottomTabBarProps) {
   const { theme, accent } = useTheme()
-  const icons: Record<string, (props: IconProps) => JSX.Element> = {
+  const icons: Record<any, (props: IconProps) => React.ReactNode> = {
     Video: VideoIcon,
     Audio: AudioIcon,
     Image: ImageIcon,
