@@ -1,4 +1,4 @@
-import { View, StyleSheet, TouchableOpacity, Dimensions, Animated } from "react-native"
+import { View, StyleSheet, Dimensions, Animated, Button } from "react-native"
 import { useTheme } from "../../theme/Theme"
 import { useNavigation } from "@react-navigation/native"
 import { useRef, useState } from "react"
@@ -10,6 +10,7 @@ import { AudioInfo } from "./fullplayer/AudioInfo"
 import { AudioSlider } from "./fullplayer/AudioSlider"
 import { Controls } from "./fullplayer/Controls"
 import { Features } from "./fullplayer/Features"
+import { AudioEngine } from "../../audio/audio.engine"
 
 const HEIGHT = Dimensions.get("window").height
 
@@ -66,6 +67,7 @@ export function FullPlayer() {
         </PanGestureHandler>
 
         <Features />
+        <Button onPress={() => AudioEngine.play("android.resource://com.client/raw/test")} title="Audio"></Button>
         <AudioInfo title="A Thousand Years" album="Twilight Saga" artist="Christina Perri" />
         <AudioSlider value={0} max={100} />
         <Controls />

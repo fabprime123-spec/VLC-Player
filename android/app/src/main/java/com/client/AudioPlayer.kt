@@ -19,17 +19,14 @@ class AudioPlayer(
 
     @ReactMethod
     fun play(path: String) {
-
         player?.release()
-
         player = MediaPlayer().apply {
-
-            setDataSource(path)
-
+            setDataSource(
+              reactApplicationContext,
+              android.net.Uri.parse(path)
+            )
             prepare()
-
             start()
-
         }
     }
 

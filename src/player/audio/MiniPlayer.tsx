@@ -2,7 +2,7 @@ import { Image, StyleSheet, TouchableOpacity, View } from "react-native"
 import { useTheme } from "../../theme/Theme"
 import { Text } from "../../components/ui/Text"
 import { useNavigation } from "@react-navigation/native"
-import cover from "../../assets/neon-light-streaks-5120x2880-21903.jpg"
+import cover from "../../assets/Death Note.jpg"
 import { Play, Pause } from "lucide-react-native"
 import { useState } from "react"
 

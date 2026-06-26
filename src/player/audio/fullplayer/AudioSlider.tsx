@@ -3,6 +3,7 @@ import { View, StyleSheet } from "react-native"
 import { useTheme } from "../../../theme/Theme"
 import { useState } from "react"
 import { Text } from "../../../components/ui/Text"
+import { Slider as S } from "../../../components/ui/Slider"
 
 interface AudioSliderProps {
   value: number
@@ -42,6 +43,7 @@ export function AudioSlider({ value, max }: AudioSliderProps) {
           maximumTrackTintColor={"#00000000"}
           style={{ height: 12 }}
         />
+
       </View>
       <View style={styles.time}>
         <Text>0:00</Text>
@@ -74,3 +76,18 @@ const styles = StyleSheet.create({
     paddingVertical: 4
   }
 })
+
+{/* <S
+          min={0}
+          max={max || 1}
+          value={position}
+          onValueChange={(val) => setPosition(val)}
+          onSlidingComplete={(val) => setPosition(val)}
+          activeColor={theme.foreground + "66"}
+          inactiveColor={theme.card}
+          thumbColor={accent}
+          thumbBorderColor="transparent"
+          trackHeight={16}
+          thumbSize={16}
+          pointerEvent={false}
+        /> */}

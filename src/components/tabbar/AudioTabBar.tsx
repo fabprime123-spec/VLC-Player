@@ -31,10 +31,11 @@ export function AudioTabBar({ activeTab, setActiveTab }: AudioTabBarProps): JSX.
       {
         tabs.map((tab: AudioRoute) => {
           const isActive: boolean = activeTab === tab
-          const Icon: (props: IconProps) => JSX.Element = audioIcons[tab]
+          const Icon: (props: IconProps) => React.ReactNode = audioIcons[tab]
 
           return <TouchableOpacity
             key={tab}
+            activeOpacity={0.9}
             onPress={() => setActiveTab(tab)}
             style={[
               styles.tab, {
@@ -46,7 +47,8 @@ export function AudioTabBar({ activeTab, setActiveTab }: AudioTabBarProps): JSX.
           >
             {Icon && (
               <Icon
-                size={26}
+                size={tab == "mv" ? 28 : 18}
+                strokeWidth={1.8}
                 color={isActive ? "#fff" : theme.muted}
               />
             )}
@@ -69,7 +71,6 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
-    gap: 0,
     height: 36,
     paddingHorizontal: 10,
     borderRadius: 999,
@@ -79,6 +80,6 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: "#fff",
     fontWeight: "600",
-    paddingRight: 4
+    paddingHorizontal: 4
   }
 })

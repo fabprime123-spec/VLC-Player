@@ -3,7 +3,7 @@ import { useTheme } from "../../theme/Theme"
 import { Audio } from "../../types/audio/audio.type"
 import { Text } from "../ui/Text"
 import { useNavigation } from "@react-navigation/native"
-import cover from "../../assets/windows-11-abstract-3840x2400-20792.png"
+import cover from "../../assets/Death Note.jpg"
 
 export function AudioCard({ audio }: { audio: Audio }) {
   const { theme, accent } = useTheme()

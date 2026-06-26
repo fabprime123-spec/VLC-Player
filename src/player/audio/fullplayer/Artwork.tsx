@@ -1,6 +1,6 @@
 import { Image, StyleSheet, View } from "react-native"
 import { useTheme } from "../../../theme/Theme"
-import paris from "../../../assets/green-abstract-3840x2160-25025.jpg"
+import paris from "../../../assets/Death Note.jpg"
 import { useState } from "react"
 
 export function Artwork() {

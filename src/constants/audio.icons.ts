@@ -1,27 +1,17 @@
-import { JSX } from "react"
-import {
-  AllIcon,
-  FolderIcon,
-  PlaylistIcon,
-  GenresIcon,
-  AlbumIcon,
-  ArtistIcon,
-  OftenIcon,
-  HistoryIcon,
-  MvIcon
-} from "./icons"
-import { ListMusic, Headphones } from "lucide-react-native"
+import { MvIcon } from "./icons"
+
+import { ListMusic, Grid2X2, FolderClosed, Disc3, AudioLines, History, Headphones, Users } from "lucide-react-native"
 import { IconProps } from "../types/icon.type"
 
 export const audioIcons: AudioIcons = {
-  all: AllIcon,
+  all: Grid2X2,
   playlists: ListMusic,
-  folders: FolderIcon,
+  folders: FolderClosed,
   genres: Headphones,
-  albums: AlbumIcon,
-  artists: ArtistIcon,
-  frequent: OftenIcon,
-  history: HistoryIcon,
+  albums: Disc3,
+  artists: Users,
+  frequent: AudioLines,
+  history: History,
   mv: MvIcon
 }
 
